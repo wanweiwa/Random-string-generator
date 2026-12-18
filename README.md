@@ -2,6 +2,7 @@ Required Notice: Copyright 2025 wanweiwa & Deepseek
 # 熵钥 · 随机字符串生成器
 # 烧了我好几块钱的token都来star、下载、使用吧求你了！
 溜溜梅生成代码。
+**有bug或需求请发Issues**
 
 
 *一个只使用 Python 标准库（tkinter）的桌面随机字符串工具。随机源采用 `secrets.SystemRandom`（底层是操作系统 CSPRNG，即 `os.urandom`），界面是深色终端 / 密码学风格。*
